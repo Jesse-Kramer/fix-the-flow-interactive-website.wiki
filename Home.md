@@ -13,3 +13,7 @@ In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op d
 [5. Testen ✅](https://github.com/OvenMagnetron/oba/wiki/5.-Testen-%E2%9C%85)
 
 [6. Review opdrachtgever 👍](https://github.com/OvenMagnetron/oba/wiki/6.-Review-opdrachtgever-%F0%9F%91%8D)
+
+## Versiebeheer
+- [Sprint 4](https://github.com/Patrickkhr/look-and-feel-corporate-identity)
+- Sprint 3 & 2 (Huidige)
